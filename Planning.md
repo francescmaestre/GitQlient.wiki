@@ -4,6 +4,8 @@ In this section I'll be adding information about when I plan to release every ve
 
 Since GitQlient is a small project driven only by myself (at least for now) I'll put the information of the next two release but beyond that I cannot plan.
 
+In general, I plan to have a month for testing between between _code freeze_ and the final release. Every **Major** and **Minor** versions will have an _alpha_, _beta_ and _release candidate_ to test. **Patches** will be release directly since they're meant to be quick urgent fixes.
+
 ## Release calendar
 | GitQlient | Phases | Original plan | Release date | Release notes | Release SHA |
 |---|---|---|---|---|---|
