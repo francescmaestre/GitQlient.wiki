@@ -20,5 +20,5 @@ In general, I plan to have a month for testing between between _code freeze_ and
 |---|---|
 | 1.0.0 | Full port from QGit<br>UI refactor<br>Blame&History view<br>Submodules support<br>Multi-repository support |
 | 1.1.0 | Merge help view<br>User manual<br>Wiki<br>Git config<br>Repo quick access list |
-| 1.2.0 | Modify old commit messages<br>Stage per hunk/line<br>Automatically update GitQlient<br>Handle multiple remotes<br>Snap package<br>Qt Marketplace |
-| 1.3.0 | Squash commits<br>Navigate through diffs<br>Provide DEB/RPM packages<br>Git LFS |
+| 1.2.0 | File vs File Diff<br>Navigate through diffs<br>Edition of files<br>Modify old commit messages<br>Automatically update GitQlient<br>Handle multiple remotes<br>Snap package<br>Qt Marketplace |
+| 1.3.0 | Squash commits<br>Stage per chunk/line<br>Provide DEB/RPM packages<br>Git LFS |
