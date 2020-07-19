@@ -9,6 +9,7 @@ Big features:
 * **File edition**: Added file edition with syntax highlight for C++.
 * **File vs file diff**: Added file vs file diff including navigation between the changes.
 * **Bright colors UI**: Added option to use bright colors schema for the UI.
+* **Update notification**: GitQlient implements a mechanism to alert the user that there is a new version available.
 
 Minor features:
 * **UI response**: Improved internal cache handling to speed up UI response.
