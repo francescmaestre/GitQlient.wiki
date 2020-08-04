@@ -19,7 +19,6 @@ Minor features:
 * **UI response**: Improved internal cache handling to speed up UI response.
 * **Mac**: Release available for Mac.
 * Improvements in the colours of the graph.
-* If clang-format is installed, you can enable it to format your files before commit.
 * Option to opt-out from prune when fetching (it was enabled by default before).
 * Re-worked the amend widget UI skeleton for committing and amending. This improves code quality as well as makes it safer to use and fix.
 * Added support for Qt 5.15.
@@ -27,5 +26,4 @@ Minor features:
 Other improvements:
 
 * Multi-threading QLogger
-* Performance analyzer using BenchmarkTool.
 * GitQlient is now in [Qt Marketplace](https://marketplace.qt.io/products/gitqlient)
