@@ -10,6 +10,7 @@ Big features:
 Minor features:
 * RPM packages available
 * Search function in code editor
+* Diff view enabled for untracked files
 * The History view now shows a green check on the author column if the commit is signed.
 * Haiku OS support
 
