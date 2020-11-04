@@ -16,12 +16,13 @@ Minor features:
 * Search functionality in code editor
 * Search functionality for the branches
 * Unified untracked and unstaged lists
-* The History view now shows a green check on the author column if the commit is signed.
-* Haiku OS support
+* The History view now shows a green check on the author column if the commit is signed
+* Haiku OS support.
 
 Other improvements:
+* Bright color schema finished
 * Repo load time improvement
 * Configurable Git custom executable path
 * Fixed bugs in QPinnableTab
 * Fixed managing newly created repos
-* Fixes in the Code editor.
+* Fixes in the Code editor
