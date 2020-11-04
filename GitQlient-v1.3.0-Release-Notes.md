@@ -4,7 +4,7 @@ A more detailed list of changes follows below.
 
 Big features:
 * **GitHub integration**: Create issues and PRs. Do code reviews of a PR with code extracts, comments, reviews and markdown support (distributed binaries and when compiling with Qt 5.15).
-* **Jenkins integration**: Review the status of your remote Jenkins server. Trigger builds and check the result of the different builds.
+* **Jenkins integration (preview)**: Review the status of your remote Jenkins server. Trigger builds and check the result of the different builds.
 * **Stage chunk**: Now it's possible to stage chunks of code instead of the whole file when working in the diff mode for the WIP (Work In Progress) files.
 * **Pomodoro**: New Pomodoro timer functionality.
 * **Deleting submodules**: Added a new option to delete a submodule.
