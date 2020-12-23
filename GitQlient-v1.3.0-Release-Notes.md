@@ -10,6 +10,7 @@ Big features:
 * **Pomodoro**: New Pomodoro timer functionality.
 * **Deleting submodules**: Added a new option to delete a submodule.
 * **Remotes**: Added basic remotes management.
+* **Config editor**: Now it's possible to edit Git config files, GitQlientSettings file and all the GitQlient configuration from once place.
 * **Big refactor on the app styles**
 * **Ready for translations**: In this version GitQlient is ready to start translating it to other languages than English.
 
