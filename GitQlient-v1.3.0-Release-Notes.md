@@ -3,7 +3,7 @@ The GitQlient 1.3.0 release contains GitHub and Jenkins integration as well as s
 A more detailed list of changes follows below.
 
 Big features:
-* **GitHub integration (beta)**: Create issues and PRs. Do code reviews of a PR with code extracts, comments, reviews and markdown support (distributed binaries and when compiling with Qt 5.15).
+* **GitHub integration**: Create issues and PRs. Do code reviews of a PR with code extracts, comments, reviews and markdown support (distributed binaries and when compiling with Qt 5.15).
 * **Jenkins integration (preview)**: Review the status of your remote Jenkins server. Trigger builds and check the result of the different builds.
 * **Stage chunk**: Now it's possible to stage chunks of code instead of the whole file when working in the diff mode for the WIP (Work In Progress) files.
 * **Subtrees**: Added subtree support.
