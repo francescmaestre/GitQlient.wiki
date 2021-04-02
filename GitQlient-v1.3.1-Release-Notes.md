@@ -7,6 +7,7 @@ Features:
 * Tags list follows the same UX design as branches
 * Improved GitQlient configuration options
 * Sequantial multi cherry-pick
+* Splitters for the HistoryWidget (Commit info panel + Branches panel)
 
 Other improvements:
 * UI size optimization
