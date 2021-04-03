@@ -1,4 +1,4 @@
-The GitQlient 1.3.1 release mainly contains UI and UX improvements as well as minor features.
+The GitQlient 1.3.1 release contains UI and UX improvements as well as minor features.
 
 A more detailed list of changes follows below.
 
