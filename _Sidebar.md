@@ -1,7 +1,5 @@
 # Table of Contents
-1. [Planning](https://github.com/francescmm/GitQlient/wiki/Planning)
-2. Development documentation (to do)
-3. Release Notes
+1. Release Notes
    1. [1.0.0](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.0.0-Release-Notes)
    2. [1.1.0](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.1.0-Release-Notes)
    3. [1.2.0](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.2.0-Release-Notes)
