@@ -1,4 +1,4 @@
-The GitQlient 1.3.0 release contains the following features:
+The GitQlient 1.4.0 release contains the following features:
 
 * Squash merge branches
 * Squash commits: it is now possible to squash the last commits of the current branch. Of course, if the commits where already pushed to remote, they will need to be pushed force.
