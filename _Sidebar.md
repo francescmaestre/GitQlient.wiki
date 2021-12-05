@@ -9,3 +9,4 @@
    7. [1.4.0](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.4.0-Release-Notes)
    8. [1.4.2](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.4.2-Release-Notes)
    9. [1.4.3](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.4.3-Release-Notes)
+   10. [1.5.0](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.5.0-Release-Notes)
