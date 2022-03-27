@@ -3,6 +3,7 @@ The GitQlient 1.5.0 release contains the following features:
 * 
 
 Technical improvements:
+
 * 
 
 Known issues:
