@@ -1,8 +1,9 @@
 The GitQlient 1.5.0 release contains the following features:
 
 * Hunks view: possible to stage by hunk or by line!
-* GitQlient supports the Qt plugin system. Jenkins and GitPlatform (access to GitHub/GitLab) have been moved to independent plugins.
-* Support for terminal via plugins (download managed inside GitQlient).
+* GitQlient supports the Qt plugin system:
+  * Jenkins and GitPlatform (access to GitHub/GitLab) have been moved to independent plugins.
+  * Support for terminal via plugins (download managed inside GitQlient) for Linux and MacOS.
 * Shortcuts on Controls panel and for toggling Branches view.
 * Delete local branches that are grouped by folder in the branches panel.
 
