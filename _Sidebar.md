@@ -10,3 +10,5 @@
 * [1.4.3](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.4.3-Release-Notes)
 * [1.5.0](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.5.0-Release-Notes)
 * [1.6.0](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.6.0-Release-Notes)
+* 1.6.1 (No Release Notes due to build hotfix)
+* [1.6.2](https://github.com/francescmm/GitQlient/wiki/GitQlient-v1.6.2-Release-Notes)
